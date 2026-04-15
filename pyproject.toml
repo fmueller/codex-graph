@@ -50,7 +50,7 @@ packages = [{ include = "codex_graph", from = "src" }]
 mypy = "^1.19.1"
 ruff = "^0.15.7"
 pre-commit = "^4.5.1"
-pytest = "^9.0.2"
+pytest = "^9.0.3"
 pytest-asyncio = ">=1.0,<2"
 testcontainers = "^4.14"
 httpx = ">=0.28.0"
